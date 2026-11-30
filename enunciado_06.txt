@@ -1,0 +1,14 @@
+Desarrollo API REST alumnos
+-Alta de alumno: Recibe los datos de un alumno y lo añade a
+la base de datos. El mismo email no puede aparecer dos veces en mismo
+curso. Devuelve el alumno añadido. Si no se pudo añadir
+error con codigo de estado 409
+-Listado de alumnos. Devuelve todos los alumnos
+-Alumnos por curso. A partir de un nombre de curso
+Devuelve todos los alumnos matriculados
+-Eliminar por email. Elimina el alumno con dicho email. Devuelve
+el alumno eliminado
+
+Aclaración: El idAlumno no se proporciona al dar de alta un alumno
+Se genera automáticamente 
+ 
