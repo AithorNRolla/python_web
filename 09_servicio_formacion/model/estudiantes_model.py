@@ -12,3 +12,7 @@ class Estudiante(BaseModel):
     curso:str
     email:str
     calificacion:float
+#Aquí empezamos a usar IA: 
+class CursoMedia(BaseModel):
+    curso:str
+    media:float
