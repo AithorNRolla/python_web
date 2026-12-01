@@ -1,7 +1,7 @@
 import httpx as http
 from model.estudiantes_model import Estudiante,Alumno,CursoMedia #CursoMedia añadido para la 2ºparte del ejercicio. 
 class Formacion_Service:
-    url="http://localhost:8000/alumnos"
+    url="http://10.95.146.206:8001/alumnos"           #"http://localhost:8000/alumnos" original, cambiada al 8001 para docker. 
     
     def alta_estudiante(self,estudiante:Estudiante):
         try:

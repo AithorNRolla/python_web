@@ -3,7 +3,7 @@ import httpx as http
 import pandas as pd
 import matplotlib.pyplot as plt
 
-URL_BASE = "http://localhost:8001"
+URL_BASE = "http://10.95.146.206:8002" #http://localhost:8001"
 
 #PARA QUE CORRA EL EJERCICIO NECESITAMOS 3 CONSOLAS ABIERTAS!!!!
 
