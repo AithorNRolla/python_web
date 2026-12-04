@@ -1,10 +1,16 @@
 from mysql.connector import pooling
-import os 
-
+import os
+""" dbconfig = {
+    "user": "root",
+    "password": os.getenv("PASS_DB"),
+    "host": os.getenv("HOST_DB"),
+    "port":3306,
+    "database": "alumnoscursos"
+} """
 dbconfig = {
     "user": "root",
-    "password": os.getenv("PASS_DB"), #He modificado esto, para poder usar Docker. "root" era la vieja password. 
-    "host": os.getenv("HOST_DB"),     #"localhost" era el viejo dominio. 
+    "password": "root",
+    "host": "localhost",
     "port":3306,
     "database": "alumnoscursos"
 }

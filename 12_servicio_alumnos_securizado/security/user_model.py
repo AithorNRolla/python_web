@@ -1,9 +1,8 @@
-
-from pydantic import BaseModel 
+from pydantic import BaseModel
 class User(BaseModel):
-    username: str
-    role: str
+    username:str
+    role:str
     
 class UserDto(BaseModel):
-    username: str
-    password: str 
+    username:str
+    password:str
